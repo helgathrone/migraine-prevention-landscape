@@ -1,0 +1,35 @@
+ae_category,keyword
+sedation_fatigue,drowsiness
+sedation_fatigue,somnolence
+sedation_fatigue,fatigue
+sedation_fatigue,tiredness
+sedation_fatigue,sleepiness
+gi_general,nausea
+gi_general,vomiting
+gi_general,diarrhea
+gi_general,abdominal pain
+gi_general,dyspepsia
+gi_general,hyperhidrosis
+gi_general,reduced appetite
+constipation,constipation
+weight_appetite,weight gain
+weight_appetite,increased appetite
+weight_appetite,decreased appetite
+weight_appetite,reduced appetite
+weight_appetite,appetite increase
+weight_appetite,appetite
+dizziness_hypotension,dizziness
+dizziness_hypotension,hypotension
+dizziness_hypotension,orthostatic hypotension
+anticholinergic,dry mouth
+anticholinergic,urinary retention
+anticholinergic,blurred vision
+injection_infusion,injection-site reactions
+injection_infusion,injection site reactions
+injection_infusion,injection-site reaction
+injection_infusion,infusion-related reaction
+injection_infusion,infusion reaction
+hypersensitivity,hypersensitivity
+hypersensitivity,pruritus
+hypersensitivity,itching
+hypersensitivity,urticaria
