@@ -824,6 +824,29 @@
    ]
   },
   {
+   "cell_type": "markdown",
+   "id": "b398253b-0533-4df2-8ddb-d4d786c6fcfb",
+   "metadata": {},
+   "source": [
+    "## 3. Adverse Event Category Design\n",
+    "\n",
+    "Raw adverse reaction text is difficult to compare directly across drugs.\n",
+    "\n",
+    "To make the comparison more structured, common adverse effects are grouped into broader analytical categories:\n",
+    "- sedation / fatigue\n",
+    "- general gastrointestinal burden\n",
+    "- constipation\n",
+    "- weight / appetite effects\n",
+    "- dizziness / hypotension\n",
+    "- anticholinergic burden\n",
+    "- injection / infusion burden\n",
+    "- hypersensitivity\n",
+    "\n",
+    "This is a project-defined analytical framework rather than a formal clinical classification system.\n",
+    "Its purpose is to support clear comparison and visual storytelling in later notebooks."
+   ]
+  },
+  {
    "cell_type": "code",
    "execution_count": 11,
    "id": "ae5f175b-f55c-4476-bdb1-ce83d51f7b81",
@@ -1237,6 +1260,23 @@
    ]
   },
   {
+   "cell_type": "markdown",
+   "id": "614bbc54-a5c5-49b7-8d97-5a7336b67db6",
+   "metadata": {},
+   "source": [
+    "## 4. Keyword-Based AE Mapping\n",
+    "\n",
+    "A lightweight keyword dictionary is used to map adverse effect text to broader categories.\n",
+    "\n",
+    "This approach is intentionally simple and transparent:\n",
+    "- it is easy to inspect\n",
+    "- it is easy to revise\n",
+    "- it works well for a small curated drug set\n",
+    "\n",
+    "The goal is not perfect medical coding, but a practical bridge from raw label text to structured comparison features."
+   ]
+  },
+  {
    "cell_type": "code",
    "execution_count": 18,
    "id": "1dc69b50-7efd-42b0-8008-c68a2e6e39ba",
@@ -1519,9 +1559,25 @@
    ]
   },
   {
+   "cell_type": "markdown",
+   "id": "e740e79a-e6e3-48b4-b16e-d05fa0ea036f",
+   "metadata": {},
+   "source": [
+    "## 5. Notebook Outputs\n",
+    "\n",
+    "By the end of this notebook, the project produces three core artifacts:\n",
+    "\n",
+    "1. `source_registry` — a registry of the primary source documents\n",
+    "2. `drug_master_table.csv` — the curated drug-level comparison table\n",
+    "3. `ae_category_mapping.csv` and `drug_master_with_ae_flags.csv` — the first structured AE coding layer\n",
+    "\n",
+    "These outputs form the analytical base for Notebook 02, where the project moves into comparison and visualization."
+   ]
+  },
+  {
    "cell_type": "code",
    "execution_count": null,
-   "id": "e740e79a-e6e3-48b4-b16e-d05fa0ea036f",
+   "id": "393cae46-e0b8-47d2-8bbe-02c5b1b8f0e8",
    "metadata": {},
    "outputs": [],
    "source": []
